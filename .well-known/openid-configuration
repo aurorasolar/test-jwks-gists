@@ -1,0 +1,4 @@
+{
+  "issuer": "https://aurorasolar.github.io/test-jwks-gists",
+  "jwks_uri": "https://aurorasolar.github.io/test-jwks-gists/jwks.json"
+}

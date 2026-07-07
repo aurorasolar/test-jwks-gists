@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "poc-2026-07-07",
+      "n": "jXlERoGYdADlMpohYLz6O7iDBivFDLi6uUC4_YQHY7lERyzky_0-9Zsp3R0RfBKulIHTXgnYgaDeL-4BxhdB3Yy-w2DdOB_ndeN2ydAqs3jkdWPBOwH5Gl4um2MhN3wy2Npz22rU6QDiCs_ThSL-3hsJrsuUbpLErLGf2npN11J1Q5SPStbVveq9pWgtRQwR24HeiLkMNuFeU9vgRJgRNgCLiOmkD8wTND7r7kTMAhSoIv0Btdt2AGFLtzin2Ff24MakzlPUEjPDVGAtg84SWVPblItkpcXSH_cIQLDjMSw4a8TvF8XvrEADLPsHdODWzURYzdxSHPJf--xvjsP40Q",
+      "e": "AQAB"
+    }
+  ]
+}
